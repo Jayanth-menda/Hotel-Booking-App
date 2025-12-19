@@ -1,0 +1,39 @@
+.hotel-list {
+  padding: 20px;
+  text-align: center;
+}
+
+.hotel-table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: black;
+  color: white;
+  font-size: large;
+}
+
+.hotel-table th, .hotel-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.hotel-table th {
+  background-color: #f4f4f4;
+}
+
+.hotel-table-image {
+  width: 100px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+th{
+  color: black;
+}
+.back{
+  height: 40px;
+  width: 160px;
+  background-color: blue;
+  color: white;
+}

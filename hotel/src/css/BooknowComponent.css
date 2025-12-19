@@ -1,0 +1,56 @@
+.booknow-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.booknow-container h1 {
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.booknow-label {
+  display: block;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.booknow-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.booknow-buttons button {
+  padding: 10px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.yes-btn {
+  background-color: #27ae60;
+  color: white;
+}
+
+.yes-btn:hover {
+  background-color: #219150;
+  transform: scale(1.05);
+}
+.no-btn {
+  color: white;
+}
+
+.no-btn:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}

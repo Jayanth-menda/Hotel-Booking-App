@@ -1,0 +1,37 @@
+.success-container {
+    text-align: center;
+    padding: 50px;
+    background-color: #f0f8ff; /* light blue background */
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    margin: 50px auto;
+    font-family: 'Arial', sans-serif;
+}
+
+.success-container h1 {
+    color: #28a745; /* green color for success */
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.success-container h2 {
+    color: #555;
+    font-size: 1.5em;
+    margin-bottom: 30px;
+}
+
+.success-container button {
+    padding: 12px 25px;
+    font-size: 1em;
+    background-color: #007bff; /* blue button */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.success-container button:hover {
+    background-color: #0056b3;
+}
